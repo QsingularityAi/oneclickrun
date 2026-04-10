@@ -1,0 +1,69 @@
+# Built-applications
+app/build
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Java / Kotlin
+*.class
+*.jar
+*.war
+*.ear
+*.klib
+
+# Gradle
+.gradle/
+gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+*.log
+local.properties
+capture/
+*.log
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# NetBeans
+nbproject/
+*.nb~
+*.swp
+*.swo
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Temporary files
+*.bak
+*.tmp
+*.swp
+*~
+~*
+
+# ProGuard (keep for release builds)
+proguard-rules.pro
+
+# Signing
+*.keystore
+*.jks
+*.pkcs12
+
+# Lint reports
+lint-results.html
+lint-results.xml
